@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#4f46e5" />
+<title>منصة نجمتي ⭐ | رفيق طفلك للتفوّق في الصف الأول</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#4f46e5;
+  --primary-dark:#312e81;
+  --accent:#f59e0b;
+  --green:#16a34a;
+  --bg:#f8fafc;
+  --text:#1e293b;
+  --muted:#64748b;
+  --border:#e2e8f0;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:'Cairo',system-ui,-apple-system,sans-serif;line-height:1.65;
+}
+a{text-decoration:none;}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#1e1b4b 0%,#4f46e5 55%,#7c3aed 100%);
+  color:#fff;padding:34px 16px 44px;text-align:center;
+  border-bottom-left-radius:32px;border-bottom-right-radius:32px;
+  box-shadow:0 14px 36px rgba(49,46,129,.25);
+}
+.badge-top{
+  display:inline-block;background:rgba(255,255,255,.16);border:1.5px solid rgba(253,224,71,.65);
+  color:#fde047;padding:5px 14px;border-radius:999px;font-size:12.5px;font-weight:800;margin-bottom:12px;
+}
+.hero h1{margin:0 0 10px;font-size:27px;font-weight:900;line-height:1.3;}
+.hero p{margin:0 auto 20px;max-width:580px;font-size:15px;opacity:.95;font-weight:600;}
+.cta-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 22px;border-radius:16px;font-size:15px;font-weight:900;
+  border:none;cursor:pointer;transition:transform .14s ease;
+}
+.btn:active{transform:scale(.96);}
+.btn-wa{background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;box-shadow:0 8px 20px rgba(22,163,74,.35);}
+.btn-app{background:#fff;color:var(--primary-dark);box-shadow:0 8px 20px rgba(15,23,42,.18);}
+
+.stats-strip{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:520px;margin:0 auto;
+}
+.stat-box{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  border-radius:16px;padding:10px 6px;backdrop-filter:blur(4px);
+}
+.stat-box b{display:block;font-size:20px;color:#fde047;line-height:1.2;}
+.stat-box span{font-size:11.5px;font-weight:700;opacity:.92;}
+
+/* Sections */
+.sec{padding:26px 0;}
+.sec-title{text-align:center;margin:0 0 6px;font-size:21px;font-weight:900;color:var(--primary-dark);}
+.sec-sub{text-align:center;margin:0 0 18px;font-size:13.5px;color:var(--muted);font-weight:700;}
+
+/* Interactive Mini Demo */
+.demo-card{
+  background:#fff;border:2.5px solid #c7d2fe;border-radius:24px;padding:20px 16px;
+  box-shadow:0 10px 26px rgba(79,70,229,.10);text-align:center;
+}
+.demo-pill{
+  display:inline-block;background:#fef3c7;color:#92400e;border:1.5px solid #fcd34d;
+  padding:4px 12px;border-radius:999px;font-size:12px;font-weight:900;margin-bottom:10px;
+}
+.demo-q{font-size:18px;font-weight:900;color:#0f172a;margin:6px 0 14px;}
+.demo-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:460px;margin:0 auto;}
+.demo-opt{
+  background:#f8fafc;border:2px solid #cbd5e1;border-radius:15px;padding:12px 10px;
+  font-size:16px;font-weight:800;color:#1e293b;cursor:pointer;font-family:inherit;
+}
+.demo-opt.ok{background:#d1fae5;border-color:#10b981;color:#065f46;}
+.demo-opt.no{background:#ffe4e6;border-color:#f43f5e;color:#9f1239;}
+.demo-msg{margin-top:12px;font-size:14px;font-weight:800;min-height:24px;}
+
+/* Features */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;}
+.card{
+  background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:16px;
+  box-shadow:0 6px 18px rgba(15,23,42,.05);
+}
+.card .ico{font-size:30px;margin-bottom:6px;display:block;}
+.card h3{margin:0 0 5px;font-size:16px;font-weight:900;color:#0f172a;}
+.card p{margin:0;font-size:13px;color:var(--muted);font-weight:600;}
+
+/* Comparison Box */
+.offer-box{
+  background:linear-gradient(135deg,#fffbeb,#fef3c7);border:2.5px solid #f59e0b;
+  border-radius:24px;padding:22px 18px;text-align:center;
+}
+.offer-box h3{margin:0 0 8px;font-size:20px;font-weight:900;color:#78350f;}
+.offer-box p{margin:0 auto 14px;max-width:540px;font-size:14px;color:#92400e;font-weight:700;}
+.price-tag{
+  display:inline-block;background:#fff;border:2px dashed #f59e0b;border-radius:16px;
+  padding:8px 20px;font-size:16px;font-weight:900;color:#b45309;margin-bottom:14px;
+}
+
+/* Testimonials */
+.quote-card{
+  background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:15px;
+}
+.quote-stars{color:#f59e0b;font-size:14px;margin-bottom:6px;}
+.quote-txt{font-size:13.5px;font-weight:700;color:#334155;margin:0 0 8px;}
+.quote-by{font-size:12px;font-weight:900;color:var(--primary);}
+
+/* Footer */
+footer{
+  text-align:center;padding:22px 16px 34px;color:var(--muted);font-size:12.5px;font-weight:700;
+}
+@media (max-width:480px){
+  .hero h1{font-size:23px;}
+  .demo-opts{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge-top">⭐ المنهاج السوري — الصف الأول الابتدائي</span>
+    <h1>اجعلي طفلكِ يحبّ الدراسة في 10 دقائق يومياً!</h1>
+    <p>منصة «نجمتي» التفاعلية تحوّل دروس الصف الأول إلى ألعاب ممتعة، نطق صوتي واضح، تمارين كتابة، ومذاكرات من ١٠ علامات — لتوفّري وقتكِ وتطمئنّي على تفوّق طفلكِ.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/963957661435?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%86%D8%AC%D9%85%D8%AA%D9%8A%20%D9%84%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%A3%D9%88%D9%84" target="_blank" rel="noopener">
+        💬 اشترك الآن عبر واتساب
+      </a>
+      <a class="btn btn-app" href="https://omaromar773.github.io/najmati/">
+        🚀 الدخول إلى المنصة
+      </a>
+    </div>
+    <div class="stats-strip">
+      <div class="stat-box"><b>125</b><span>درس تفاعلي كامل</span></div>
+      <div class="stat-box"><b>6 كتب</b><span>مطابقة للمنهاج 100%</span></div>
+      <div class="stat-box"><b>16</b><span>شهادة تفوّق بصورة الطفل</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- Mini Interactive Demo -->
+  <section class="sec">
+    <h2 class="sec-title">🎁 جرّبي بنفسكِ قبل الاشتراك</h2>
+    <p class="sec-sub">اختاري الإجابة الصحيحة لترَي كيف يتفاعل طفلكِ مع منصة نجمتي:</p>
+    <div class="demo-card">
+      <span class="demo-pill" id="demoStep">سؤال تجريبي ١ من ٢</span>
+      <div class="demo-q" id="demoQ">🐻 أيُّ حرفٍ نسمعه في آخر كلمة (دُبّ)؟</div>
+      <div class="demo-opts" id="demoOpts"></div>
+      <div class="demo-msg" id="demoMsg"></div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="sec">
+    <h2 class="sec-title">لماذا تختار الأمهات منصة «نجمتي»؟</h2>
+    <p class="sec-sub">كل ما يحتاجه طفل الصف الأول في مكان واحد آمن وممتع</p>
+    <div class="grid">
+      <div class="card">
+        <span class="ico">📖</span>
+        <h3>مطابقة تامة للمنهاج السوري</h3>
+        <p>العربية لغتي، الرياضيات، العلوم، التربية الدينية، الإنجليزية وكتاب الأنشطة بنفس عناوين وأهداف الكتاب المدرسي.</p>
+      </div>
+      <div class="card">
+        <span class="ico">✍️</span>
+        <h3>لوحة كتابة ذكية للحروف والأرقام</h3>
+        <p>يتدرّب الطفل على رسم الحرف والرقم بالاتجاه الصحيح مع أسهم إرشادية وتشجيع فوري بالنجوم.</p>
+      </div>
+      <div class="card">
+        <span class="ico">📝</span>
+        <h3>محاكي المذاكرة المدرسية (من ١٠)</h3>
+        <p>اختبارات قصيرة لكل مادة تهيّئ الطفل للمدرسة وتُظهر للأم العلامة ونقاط القوة والضعف فوراً.</p>
+      </div>
+      <div class="card">
+        <span class="ico">🏆</span>
+        <h3>شهادات تفوّق باسم وصورة طفلكِ</h3>
+        <p>أصدِري شهادة تفوّق فاخرة باسم طفلكِ وصورته وشاركيها مع العائلة لتعزيز ثقته بنفسه.</p>
+      </div>
+      <div class="card">
+        <span class="ico">💡</span>
+        <h3>المخترع الذكي وألغاز المنطق</h3>
+        <p>تجارب علمية آمنة وألغاز ذكاء تنمّي التفكير الإبداعي وتجعل الطفل ينتظر وقت الدراسة بحماس.</p>
+      </div>
+      <div class="card">
+        <span class="ico">👩‍👦</span>
+        <h3>لوحة الأم وسلّة مراجعة الأخطاء</h3>
+        <p>كل سؤال يخطئ به الطفل يُحفظ تلقائياً لمراجعته بهدوء، مع جواز تقدّم واضح يريح قلب الأم.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value / Offer -->
+  <section class="sec">
+    <div class="offer-box">
+      <h3>💡 استثمار بسيط في مستقبل طفلكِ</h3>
+      <p>سعر الاشتراك السنوي في منصة «نجمتي» أقل من تكلفة درسين خصوصيين فقط، ويبقى مع طفلكِ طوال العام الدراسي في أي وقت ومن أي هاتف!</p>
+      <div class="price-tag">⭐ اشتراك رمزي وميسّر — تفعيل فوري خلال دقائق</div><br>
+      <a class="btn btn-wa" href="https://wa.me/963957661435?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D9%85%D9%86%D8%B5%D8%A9%20%D9%86%D8%AC%D9%85%D8%AA%D9%8A" target="_blank" rel="noopener">
+        💬 تواصلي معنا الآن على واتساب
+      </a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="sec">
+    <h2 class="sec-title">💬 ماذا تقول الأمهات عن «نجمتي»؟</h2>
+    <p class="sec-sub">تجارب حقيقية لأهالي طلاب الصف الأول</p>
+    <div class="grid">
+      <div class="quote-card">
+        <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+        <p class="quote-txt">«ابني كان يهرب من الدراسة، والآن يطلب مني بنفسه أن يفتح نجمتي ليربح النجوم ويلعب مع نجمون!»</p>
+        <div class="quote-by">— أم ليث • دمشق</div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+        <p class="quote-txt">«أجمل شيء أن كل الدروس مطابقة لكتاب المدرسة بالترتيب، وفّرت عليّ ساعات من التحضير اليومي.»</p>
+        <div class="quote-by">— أم سارة • ريف دمشق</div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+        <p class="quote-txt">«فكرة شهادة التفوّق بصورة بنتي ومذاكرة الـ ١٠ علامات أعطتها ثقة رائعة بنفسها في الصف.»</p>
+        <div class="quote-by">— أم ميلا • دمشق</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  منصة «نجمتي» التعليمية التفاعلية ⭐ — الصف الأول الابتدائي (المنهاج السوري)<br>
+  للدعم والاشتراك: <a href="https://wa.me/963957661435" style="color:#4f46e5;">00963957661435</a>
+</footer>
+
+<script>
+const demoQuestions = [
+  {
+    step: "سؤال تجريبي ١ من ٢ (العربية لغتي)",
+    q: "🐻 أيُّ حرفٍ نسمعه في آخر كلمة (دُبّ)؟",
+    opts: ["حرف الباء (ب)", "حرف التاء (ت)", "حرف الميم (م)", "حرف السين (س)"],
+    ans: 0,
+    okMsg: "أحسنتِ! 🌟 إجابة صحيحة — هكذا يتعلّم طفلكِ الحروف بالصوت والصورة."
+  },
+  {
+    step: "سؤال تجريبي ٢ من ٢ (الرياضيات)",
+    q: "🍎🍎 + 🍏🍏🍏 = كم تفاحة لدينا معاً؟",
+    opts: ["٤ تفاحات", "٥ تفاحات", "٦ تفاحات", "٣ تفاحات"],
+    ans: 1,
+    okMsg: "رائع جداً! 🎉 أتممتِ التجربة بنجاح — اضغطي على زر واتساب لتفعيل المنصة لطفلكِ الآن!"
+  }
+];
+let curDemo = 0;
+
+function playBeep(good){
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = "triangle";
+    o.frequency.value = good ? 660 : 240;
+    g.gain.setValueAtTime(0.12, ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.22);
+    o.connect(g); g.connect(ctx.destination);
+    o.start(); o.stop(ctx.currentTime + 0.24);
+  }catch(e){}
+}
+
+function renderDemo(){
+  const item = demoQuestions[curDemo];
+  document.getElementById("demoStep").textContent = item.step;
+  document.getElementById("demoQ").textContent = item.q;
+  document.getElementById("demoMsg").textContent = "";
+  const box = document.getElementById("demoOpts");
+  box.innerHTML = "";
+  item.opts.forEach((txt, idx) => {
+    const b = document.createElement("button");
+    b.className = "demo-opt";
+    b.textContent = txt;
+    b.onclick = () => {
+      if(idx === item.ans){
+        b.classList.add("ok");
+        playBeep(true);
+        document.getElementById("demoMsg").style.color = "#059669";
+        document.getElementById("demoMsg").textContent = item.okMsg;
+        if(curDemo < demoQuestions.length - 1){
+          setTimeout(() => { curDemo++; renderDemo(); }, 1600);
+        }
+      } else {
+        b.classList.add("no");
+        playBeep(false);
+        document.getElementById("demoMsg").style.color = "#dc2626";
+        document.getElementById("demoMsg").textContent = "حاول مرة أخرى يا بطل! 💪";
+      }
+    };
+    box.appendChild(b);
+  });
+}
+renderDemo();
+</script>
+</body>
+</html>
