@@ -1353,74 +1353,6 @@ body.theme-royal .topbar{background:linear-gradient(135deg,#831843 0%,#db2777 55
   .cert-form-grid{grid-template-columns:1fr;}
 }
 
-
-/* ===== VOICE SELECTOR & CONTESTANTS ARENA (المسابقون والآراء) ===== */
-.hero-comp-pill{
-  display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,#7c3aed,#ec4899);
-  color:#fff;border:2px solid #f5d0fe;border-radius:14px;padding:6px 11px;
-  font-size:12px;font-weight:900;box-shadow:0 4px 12px rgba(124,58,237,.25);
-}
-.hero-voice-pill{
-  display:inline-flex;align-items:center;gap:5px;background:#fff;
-  color:#3730a3;border:2px solid #a5b4fc;border-radius:14px;padding:6px 11px;
-  font-size:12px;font-weight:900;box-shadow:0 4px 10px rgba(79,70,229,.14);
-}
-.voice-option-card{
-  background:#f8fafc;border:2px solid #cbd5e1;border-radius:16px;padding:11px 12px;
-  margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;
-  text-align:right;cursor:pointer;transition:border-color .15s,background .15s;
-}
-.voice-option-card.active{border-color:#4f46e5;background:#eef2ff;box-shadow:0 5px 14px rgba(79,70,229,.14);}
-.voice-meta b{display:block;font-size:14px;font-weight:900;color:#1e1b4b;}
-.voice-meta span{font-size:11.5px;font-weight:700;color:#64748b;}
-
-.comp-hero{
-  background:linear-gradient(135deg,#312e81 0%,#5b21b6 55%,#be185d 100%);
-  color:#fff;border-radius:24px;padding:16px;margin-bottom:14px;
-  border:2.5px solid #f0abfc;box-shadow:0 12px 28px rgba(91,33,182,.24);
-}
-.comp-podium{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;align-items:end;
-}
-.podium-col{
-  background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.28);
-  border-radius:16px;padding:10px 6px;text-align:center;backdrop-filter:blur(4px);
-}
-.podium-col.p1{
-  background:linear-gradient(180deg,rgba(253,224,71,.32),rgba(245,158,11,.22));
-  border-color:#fde047;padding-top:14px;padding-bottom:14px;
-}
-.podium-crown{font-size:24px;line-height:1.1;}
-.podium-name{font-size:13px;font-weight:900;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.podium-pts{font-size:11.5px;font-weight:900;color:#fde047;}
-
-.comp-subtabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px;}
-.comp-subtab{
-  background:#f1f5f9;color:#475569;border:2px solid transparent;border-radius:14px;
-  padding:9px 8px;font-size:13px;font-weight:900;
-}
-.comp-subtab.active{background:var(--primary-soft);color:var(--primary-dark);border-color:var(--primary);}
-
-.rank-row{
-  background:#fff;border:2px solid #e2e8f0;border-radius:16px;padding:10px 12px;
-  margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;
-}
-.rank-row.me{border-color:#f59e0b;background:linear-gradient(135deg,#fffbeb,#fef3c7);}
-.rank-num{
-  width:32px;height:32px;border-radius:11px;background:#eef2ff;color:#3730a3;
-  font-size:14px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;
-}
-.rank-row.me .rank-num{background:#f59e0b;color:#fff;}
-
-.review-card{
-  background:#fff;border:2px solid #e2e8f0;border-radius:18px;padding:12px 14px;margin-bottom:10px;
-}
-.review-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:5px;}
-.review-author{font-size:13.5px;font-weight:900;color:#1e1b4b;}
-.review-role{font-size:11px;font-weight:800;background:#f1f5f9;color:#475569;padding:2px 8px;border-radius:999px;}
-.review-stars{color:#f59e0b;font-size:13px;letter-spacing:1px;}
-.review-body{font-size:13px;font-weight:700;color:#334155;margin:4px 0 0;line-height:1.5;}
-
 </style>
 </head>
 <body>
@@ -1544,22 +1476,6 @@ body.theme-royal .topbar{background:linear-gradient(135deg,#831843 0%,#db2777 55
 </div>
 
 
-
-<!-- ==================== VOICE SETTINGS & PREVIEW MODAL ==================== -->
-<div id="voiceModal" class="modal-overlay">
-  <div class="modal-box" style="max-width:440px;">
-    <div class="modal-head">
-      <h3>🎙️ اختيار وتجربة نبرة الصوت البشري</h3>
-      <button class="btn-close-x" onclick="closeVoiceModal()">×</button>
-    </div>
-    <p style="font-size:12.5px;font-weight:700;color:var(--muted);margin:0 0 10px;">
-      اختر النبرة الأنسب لطفلك وجرّبها فوراً؛ المنصة تنتقي تلقائياً أنقى صوت طبيعي متوفر على جهاز كل مشترك:
-    </p>
-    <div id="voicePresetsList"></div>
-    <div id="detectedDeviceVoicesBox" style="background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:14px;padding:10px 12px;margin-top:10px;font-size:12px;color:#334155;"></div>
-  </div>
-</div>
-
 <!-- ==================== 10-MARK EXAM SIMULATOR MODAL ==================== -->
 <div id="examModal" class="modal-overlay">
   <div class="modal-box exam-modal-box">
@@ -1661,8 +1577,6 @@ body.theme-royal .topbar{background:linear-gradient(135deg,#831843 0%,#db2777 55
               <button class="hero-inv-pill" onclick="openSmartInventor()">💡 المخترع الذكي 🔬</button>
               <button class="hero-exam-pill" onclick="openExamSimulator()">📝 مذاكرة من ١٠</button>
               <button class="hero-cert-pill" onclick="openCertStudio()">🏆 شهادات التفوّق</button>
-              <button class="hero-comp-pill" onclick="openContestantsTab()">🏅 المسابقون والآراء</button>
-              <button class="hero-voice-pill" onclick="openVoiceModal()">🎙️ نبرة الصوت</button>
             </div>
           </div>
           <div class="hero-badge" id="overallProgressBadge">0 / 125 درس</div>
@@ -1847,12 +1761,6 @@ body.theme-royal .topbar{background:linear-gradient(135deg,#831843 0%,#db2777 55
       <div id="inventorWorkView" style="display:none;"></div>
     </section>
 
-
-    <!-- TAB 7: CONTESTANTS & OPINIONS (خانة المسابقين والآراء) -->
-    <section id="tabContestants" class="tab-section">
-      <div id="contestantsContainer"></div>
-    </section>
-
   </main>
 
   <!-- Floating Interactive Najmoun Companion -->
@@ -1877,9 +1785,6 @@ body.theme-royal .topbar{background:linear-gradient(135deg,#831843 0%,#db2777 55
     <button class="nav-btn" data-tab="tabMistakes" onclick="switchTab('tabMistakes',this)">
       <span class="ico">🧺</span>المراجعة
       <span id="mistakesBadge" class="badge-dot">0</span>
-    </button>
-    <button class="nav-btn" data-tab="tabContestants" onclick="switchTab('tabContestants',this)">
-      <span class="ico">🏅</span>المسابقون
     </button>
     <button class="nav-btn" data-tab="tabMom" onclick="switchTab('tabMom',this)">
       <span class="ico">👩‍👦</span>الأم
@@ -2190,144 +2095,45 @@ function playApplause(duckForVoice=false){
 // Pre-warm applause buffer smoothly on first user tap anywhere
 document.addEventListener("pointerdown", _ensureApplauseBuffer, {once:true, passive:true});
 
-const VOICE_PROFILES = [
-  {
-    id:"teacher_warm",
-    title:"👩‍🏫 المعلمة سلمى (دافئة وواضحة)",
-    desc:"صوت أنثوي هادئ ومحبب للأطفال مع مخارج حروف واضحة",
-    gender:"female", rateSlow:0.86, rateNorm:0.98, pitch:1.06,
-    sample:"أهلاً بكَ يا بطلَ الصفِّ الأوَّل! هيا نَقرأُ وَنَتَعَلَّمُ مَعاً بِكُلِّ حُبٍّ وَنَشاط."
-  },
-  {
-    id:"story_gentle",
-    title:"🌸 الراوية ليلى (قصص وأناشيد)",
-    desc:"نبرة حنونة مناسبة للأناشيد والقصص والتربية الدينية",
-    gender:"female", rateSlow:0.83, rateNorm:0.95, pitch:1.10,
-    sample:"يا غالِيَتي يا مَدْرَسَتي، يا لَحْناً حُلْواً في شَفَتي!"
-  },
-  {
-    id:"mentor_male",
-    title:"👨‍🏫 الأستاذ طارق (حماسي ومشجّع)",
-    desc:"صوت رجولي واضح ومشجّع للمسابقات والرياضيات والعلوم",
-    gender:"male", rateSlow:0.87, rateNorm:0.99, pitch:0.95,
-    sample:"أَحسنتَ يا مُخترِعَ المُستَقبَل! إِجابَةٌ رائِعَةٌ تَستَحِقُّ نَجمَةً ذَهَبِيَّة."
-  },
-  {
-    id:"najmoun_buddy",
-    title:"⭐ نجمون الصغير (مرح وسريع)",
-    desc:"نبرة طفولية مرحة ومليئة بالحيوية والتشجيع",
-    gender:"female", rateSlow:0.90, rateNorm:1.03, pitch:1.18,
-    sample:"مرحباً! أنا نَجمون رَفيقُكَ الذَّكي، هَيّا نَجمَعُ النُّجومَ مَعاً!"
-  }
-];
-
-let selectedVoiceProfileId = localStorage.getItem(LS_PREFIX + "voice_profile") || "teacher_warm";
-let selectedExactVoiceURI = localStorage.getItem(LS_PREFIX + "exact_voice_uri") || "";
-
-function getActiveVoiceProfile(){
-  return VOICE_PROFILES.find(p => p.id === selectedVoiceProfileId) || VOICE_PROFILES[0];
-}
-
-function pickBestVoice(langPrefix, wantFemale = true){
-  if(!("speechSynthesis" in window)) return null;
-  const voices = window.speechSynthesis.getVoices() || [];
-  if(langPrefix === "ar" && selectedExactVoiceURI){
-    const exact = voices.find(v => v.voiceURI === selectedExactVoiceURI);
-    if(exact) return exact;
-  }
-  const matching = voices.filter(v => (v.lang || "").toLowerCase().startsWith(langPrefix));
-  if(!matching.length) return null;
-
-  const scoreVoice = (v) => {
-    const name = (v.name || "").toLowerCase();
-    let s = 0;
-    if(/natural|neural|online|google|siri|enhanced|premium|wavenet|microsoft/.test(name)) s += 55;
-    if(!v.localService) s += 20;
-    const isFem = /female|woman|girl|zeina|salma|hoda|mariam|amira|laila|sara|fatima|zoe|samantha|victoria|zira|aria|jenny/.test(name);
-    const isMale = /male|man|boy|tarik|maged|omar|naayf|hamza|daniel|alex|david|guy|bassel|shakir/.test(name);
-    if(wantFemale && isFem) s += 25;
-    if(!wantFemale && isMale) s += 25;
-    if(/ar-sa|ar-sy|ar-jo|ar-lb|en-gb|en-us/.test((v.lang || "").toLowerCase())) s += 10;
-    return s;
-  };
-
-  return matching.sort((a, b) => scoreVoice(b) - scoreVoice(a))[0];
-}
-
-function cleanTextForNaturalSpeech(text, isArabic = true){
-  return String(text || "")
-    .replace(/[✅❌🔊🎉⭐🌟📖🎨🏠🍎🐘🎹🏖️⚽🎭👑💡🔬📝🏆🔥🛍️🧺👩‍👦✏️🔢🌱🕌🇬🇧🏅🎙️💬📋🔓🔒]/g, " ")
-    .replace(/•|\|/g, " ، ")
-    .replace(/←|→/g, " ثم ")
-    .replace(/≠/g, isArabic ? " عكس " : " not equal ")
-    .replace(/=/g, isArabic ? " يساوي " : " equals ")
-    .replace(/\(.*?\)/g, (m) => m.length <= 6 ? "" : m)
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function splitIntoNaturalChunks(text){
-  const parts = text.split(/(?<=[.!؟،؛:])\s+|
-+/);
-  return parts.map(p => p.trim()).filter(Boolean);
-}
-
-let _speechQueueId = 0;
-
-function speakNaturalSequence(text, langCode = "ar-SA", isArabic = true){
+function speakArabic(text){
   if(!("speechSynthesis" in window)) return;
   try{
     window.speechSynthesis.cancel();
-    const myQueue = ++_speechQueueId;
-    const cleaned = cleanTextForNaturalSpeech(text, isArabic);
-    if(!cleaned) return;
-
-    const prof = getActiveVoiceProfile();
-    const chunks = splitIntoNaturalChunks(cleaned);
-    const voice = pickBestVoice(isArabic ? "ar" : "en", prof.gender === "female");
-    let idx = 0;
-
-    const speakNext = () => {
-      if(myQueue !== _speechQueueId || idx >= chunks.length) return;
-      const u = new SpeechSynthesisUtterance(chunks[idx++]);
-      u.lang = langCode;
-      if(voice) u.voice = voice;
-      u.rate = slowSpeech ? prof.rateSlow : prof.rateNorm;
-      u.pitch = prof.pitch;
-      u.onend = () => {
-        if(myQueue === _speechQueueId && idx < chunks.length){
-          setTimeout(speakNext, 150);
-        }
-      };
-      u.onerror = () => {
-        if(myQueue === _speechQueueId && idx < chunks.length) speakNext();
-      };
-      window.speechSynthesis.speak(u);
-    };
-
-    speakNext();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "ar-SA";
+    u.rate = slowSpeech ? 0.78 : 0.96;
+    u.pitch = 1.05;
+    const voices = window.speechSynthesis.getVoices();
+    const arVoice = voices.find(v=>/^ar/i.test(v.lang)) || voices.find(v=>/arab/i.test(v.name || ""));
+    if(arVoice) u.voice = arVoice;
+    window.speechSynthesis.speak(u);
   }catch(e){}
 }
-
-function speakArabic(text){
-  speakNaturalSequence(text, "ar-SA", true);
-}
-
-if("speechSynthesis" in window){
-  window.speechSynthesis.getVoices();
-  window.speechSynthesis.onvoiceschanged = () => { window.speechSynthesis.getVoices(); };
-}
+if("speechSynthesis" in window){ window.speechSynthesis.onvoiceschanged = ()=>{}; }
 
 function speakEnglish(text){
-  speakNaturalSequence(text, "en-US", false);
+  if(!("speechSynthesis" in window)) return;
+  try{
+    window.speechSynthesis.cancel();
+    const clean = (text || "").replace(/[✅❌🔊🎉⭐🌟📖🎨🏠🍎🐘🎹🏖️⚽🎭👑]/g,"").trim();
+    if(!clean) return;
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = "en-US";
+    u.rate = slowSpeech ? 0.78 : 0.95;
+    u.pitch = 1.05;
+    const voices = window.speechSynthesis.getVoices();
+    const enVoice = voices.find(v=>/^en[-_]GB/i.test(v.lang)) || voices.find(v=>/^en/i.test(v.lang));
+    if(enVoice) u.voice = enVoice;
+    window.speechSynthesis.speak(u);
+  }catch(e){}
 }
 
 function speakSmart(text){
   const t = String(text || "");
   const lat = (t.match(/[A-Za-z]/g) || []).length;
-  const ar = (t.match(/[؀-ۿ]/g) || []).length;
+  const ar = (t.match(/[\u0600-\u06FF]/g) || []).length;
   if(lat > 0 && lat >= ar){
-    const enOnly = t.replace(/[؀-ۿ،؟؛«»()]/g, " ").replace(/\s+/g," ").trim();
+    const enOnly = t.replace(/[\u0600-\u06FF،؟؛«»()]/g, " ").replace(/\s+/g," ").trim();
     speakEnglish(enOnly || t);
   } else {
     speakArabic(t);
@@ -2338,57 +2144,6 @@ function toggleSpeechSpeed(){
   slowSpeech = !slowSpeech;
   document.getElementById("speedToggleBtn").textContent = slowSpeech ? "🔊 بطيء" : "🔊 عادي";
   showToast(slowSpeech ? "سرعة النطق: بطيئة وواضحة للطفل 🐢" : "سرعة النطق: طبيعية 🐇");
-}
-
-function openVoiceModal(){
-  document.getElementById("voiceModal").classList.add("open");
-  renderVoiceModal();
-}
-function closeVoiceModal(){
-  document.getElementById("voiceModal").classList.remove("open");
-}
-function selectVoiceProfile(id){
-  selectedVoiceProfileId = id;
-  localStorage.setItem(LS_PREFIX + "voice_profile", id);
-  const prof = getActiveVoiceProfile();
-  renderVoiceModal();
-  speakArabic(prof.sample);
-  showToast("تم تفعيل نبرة: " + prof.title);
-}
-function selectExactDeviceVoice(uri){
-  selectedExactVoiceURI = uri;
-  localStorage.setItem(LS_PREFIX + "exact_voice_uri", uri);
-  renderVoiceModal();
-  const prof = getActiveVoiceProfile();
-  speakArabic(prof.sample);
-}
-function renderVoiceModal(){
-  const listEl = document.getElementById("voicePresetsList");
-  if(!listEl) return;
-  listEl.innerHTML = VOICE_PROFILES.map(p => {
-    const active = p.id === selectedVoiceProfileId ? "active" : "";
-    return `<div class="voice-option-card ${active}" onclick="selectVoiceProfile('${p.id}')">
-      <div class="voice-meta">
-        <b>${p.title}</b>
-        <span>${p.desc}</span>
-      </div>
-      <button class="btn-speak soft" onclick="event.stopPropagation();selectVoiceProfile('${p.id}')">🔊 جرّب</button>
-    </div>`;
-  }).join("");
-
-  const devBox = document.getElementById("detectedDeviceVoicesBox");
-  if(devBox && ("speechSynthesis" in window)){
-    const arVoices = (window.speechSynthesis.getVoices() || []).filter(v => (v.lang || "").toLowerCase().startsWith("ar"));
-    if(arVoices.length){
-      const opts = [`<option value="">تلقائي (أفضل صوت متوفر على الجهاز)</option>`]
-        .concat(arVoices.map(v => `<option value="${v.voiceURI}" ${v.voiceURI === selectedExactVoiceURI ? "selected" : ""}>${v.name} (${v.lang})</option>`))
-        .join("");
-      devBox.innerHTML = `<div style="font-weight:900;color:#1e1b4b;margin-bottom:5px;">📱 أصوات اللغة العربية المكتشفة على هاتفك (${arVoices.length}):</div>
-        <select class="admin-select" style="padding:7px 9px;font-size:12.5px;" onchange="selectExactDeviceVoice(this.value)">${opts}</select>`;
-    } else {
-      devBox.innerHTML = `💡 يعمل الصوت تلقائياً بأفضل إعداد متاح على المتصفح، ولأفضل جودة بشرية على أندرويد تأكد من تفعيل حزمة العربية في <b>Google Speech Services</b>.`;
-    }
-  }
 }
 
 function showToast(msg){
@@ -8871,7 +8626,6 @@ function switchTab(tabId, btn){
   if(tabId === "tabNajmoun") renderNajmounRoom();
   if(tabId === "tabStudio") initStudio();
   if(tabId === "tabMistakes") renderMistakes();
-  if(tabId === "tabContestants") renderContestantsTab();
   if(tabId === "tabMom") updateHeaderAndDashboard();
   const dock = document.getElementById("najmounDock");
   if(dock) dock.classList.toggle("show", tabId !== "tabNajmoun");
@@ -14870,209 +14624,6 @@ if(document.getElementById("appShell").style.display === "block"){
     najmounReact("happy", `أهلاً يا ${appState.childName}! أنا نجمون رفيقك ⭐ اضغط عليّ للعب!`, false);
   }, 700);
 }
-
-/* =========================================================================
-   CONTESTANTS LEADERBOARD & OPINIONS (خانة المسابقين والآراء)
-   ========================================================================= */
-let contestantsSubTab = "ranks";
-
-const DEFAULT_CONTESTANTS = [
-  {name:"ميلا عمر أبو زيد", city:"دمشق", stars:148, streak:12, badge:"بطلة التحدي الأسبوعي 👑"},
-  {name:"ليث سامر الحسن", city:"دمشق", stars:134, streak:9, badge:"عبقري الرياضيات 🔢"},
-  {name:"سارة محمود العلي", city:"حلب", stars:121, streak:8, badge:"نجمة القراءة 📖"},
-  {name:"كريم طارق الشامي", city:"حمص", stars:109, streak:7, badge:"المخترع الذكي 🔬"},
-  {name:"جود إياد النجار", city:"اللاذقية", stars:96, streak:6, badge:"حافظة القرآن 🕌"},
-  {name:"زينب فراس المصري", city:"طرطوس", stars:84, streak:5, badge:"نجمة الإنجليزية 🇬🇧"}
-];
-
-const DEFAULT_OPINIONS = [
-  {
-    id:"op1", author:"أم ليث", role:"ولية أمر • دمشق", rating:5, date:"منذ يومين",
-    text:"تطبيق رائع ومطابق تماماً لكتاب الصف الأول في سورية، ابني صار ينتظر تحدي اليوم ليحافظ على شعلته!"
-  },
-  {
-    id:"op2", author:"المعلمة ريم", role:"معلمة صف أول", rating:5, date:"منذ 4 أيام",
-    text:"تقسيم الدروس إلى شرح وأسئلة وكتابة وتركيب ممتاز جداً، ولوحة التتبع تساعد الطفل على كتابة الحرف على السطر."
-  },
-  {
-    id:"op3", author:"أبو كريم", role:"ولي أمر • حمص", rating:5, date:"منذ أسبوع",
-    text:"فكرة محاكي المذاكرة من ١٠ وشهادات التفوّق بصورة الطفل حفّزت ابني بشكل مذهل، جزاكم الله خيراً."
-  },
-  {
-    id:"op4", author:"ميلا ⭐", role:"متسابقة • الصف الأول", rating:5, date:"اليوم",
-    text:"أحببت نجمون والمخترع الذكي والألغاز كثيراً! جمعت نجوماً واشتريت تاجاً لرفيقي نجمون."
-  }
-];
-
-function getSavedOpinions(){
-  try{
-    const raw = localStorage.getItem(LS_PREFIX + "opinions");
-    if(raw){
-      const arr = JSON.parse(raw);
-      if(Array.isArray(arr) && arr.length) return arr;
-    }
-  }catch(e){}
-  return DEFAULT_OPINIONS.slice();
-}
-
-function saveOpinionsList(list){
-  try{ localStorage.setItem(LS_PREFIX + "opinions", JSON.stringify(list)); }catch(e){}
-}
-
-function openContestantsTab(){
-  const btn = document.querySelector('.nav-btn[data-tab="tabContestants"]');
-  switchTab("tabContestants", btn);
-}
-
-function setContestantsSubTab(st){
-  contestantsSubTab = st;
-  renderContestantsTab();
-}
-
-function submitNewOpinion(){
-  const nameInp = document.getElementById("opAuthorInput");
-  const roleSel = document.getElementById("opRoleSelect");
-  const starsSel = document.getElementById("opRatingSelect");
-  const textInp = document.getElementById("opTextInput");
-  const author = (nameInp ? nameInp.value.trim() : "") || (appState.childName || "بطل نجمتي");
-  const role = roleSel ? roleSel.value : "متسابق • الصف الأول";
-  const rating = parseInt(starsSel ? starsSel.value : "5", 10) || 5;
-  const text = textInp ? textInp.value.trim() : "";
-  if(!text){
-    showToast("يرجى كتابة رأيك أو تجربتك أولاً ✍️");
-    return;
-  }
-  const list = getSavedOpinions();
-  list.unshift({
-    id:"op_" + Date.now(),
-    author,
-    role,
-    rating,
-    date:"الآن",
-    text
-  });
-  saveOpinionsList(list);
-  playTone("win");
-  showToast("شكراً لمشاركة رأيك الجميل في خانة المسابقين ⭐");
-  renderContestantsTab();
-}
-
-function renderContestantsTab(){
-  const mount = document.getElementById("contestantsContainer");
-  if(!mount) return;
-
-  const myName = (appState.childName || "بطل الصف الأول").trim();
-  const myStars = appState.stars || 0;
-  const myStreak = appState.streak || 0;
-  const myCompleted = Object.keys(appState.completed || {}).length;
-
-  const all = DEFAULT_CONTESTANTS.map(c => ({...c, isMe:false}));
-  all.push({
-    name: myName + " (أنت ⭐)",
-    city: "سورية",
-    stars: myStars,
-    streak: myStreak,
-    badge: myCompleted >= 10 ? "متفوّق نجمتي 🏅" : "متسابق نشيط 🚀",
-    isMe: true
-  });
-  all.sort((a,b) => (b.stars - a.stars) || (b.streak - a.streak));
-
-  const top3 = [all[1] || all[0], all[0], all[2] || all[0]];
-  const myRank = all.findIndex(x => x.isMe) + 1;
-
-  const ranksHtml = all.map((c, idx) => `
-    <div class="rank-row ${c.isMe ? 'me' : ''}">
-      <div style="display:flex;align-items:center;gap:10px;min-width:0;">
-        <div class="rank-num">${idx === 0 ? "🥇" : idx === 1 ? "🥈" : idx === 2 ? "🥉" : (idx+1)}</div>
-        <div style="min-width:0;">
-          <div style="font-size:14px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${c.name}</div>
-          <div style="font-size:11.5px;font-weight:700;color:#64748b;">${c.city} • ${c.badge}</div>
-        </div>
-      </div>
-      <div style="text-align:left;flex-shrink:0;">
-        <div style="font-size:14px;font-weight:900;color:#d97706;">⭐ ${c.stars}</div>
-        <div style="font-size:11px;font-weight:800;color:#ea580c;">🔥 ${c.streak} يوم</div>
-      </div>
-    </div>
-  `).join("");
-
-  const opinions = getSavedOpinions();
-  const opinionsHtml = `
-    <div style="background:#f8fafc;border:2px solid #e2e8f0;border-radius:18px;padding:13px;margin-bottom:13px;">
-      <div style="font-size:14px;font-weight:900;color:#1e1b4b;margin-bottom:8px;">✍️ أضف رأيك وتقييمك في خانة المسابقين</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:7px;">
-        <input id="opAuthorInput" class="admin-input" style="padding:8px 10px;font-size:13px;" type="text" placeholder="الاسم (مثال: أم ليث)" value="${myName}" />
-        <select id="opRoleSelect" class="admin-select" style="padding:8px 10px;font-size:13px;">
-          <option value="متسابق • الصف الأول">متسابق • الصف الأول</option>
-          <option value="ولية أمر / ولي أمر">ولية أمر / ولي أمر</option>
-          <option value="معلم / معلمة">معلم / معلمة</option>
-        </select>
-      </div>
-      <div style="margin-bottom:7px;">
-        <select id="opRatingSelect" class="admin-select" style="padding:8px 10px;font-size:13px;">
-          <option value="5">⭐⭐⭐⭐⭐ ممتاز جداً (٥ / ٥)</option>
-          <option value="4">⭐⭐⭐⭐ رائع (٤ / ٥)</option>
-          <option value="3">⭐⭐⭐ جيد (٣ / ٥)</option>
-        </select>
-      </div>
-      <textarea id="opTextInput" class="admin-input" rows="2" style="resize:vertical;margin-bottom:8px;font-size:13px;" placeholder="اكتب رأيك حول الدروس، الصوت، أو تجربة طفلك في المسابقة..."></textarea>
-      <button class="btn-primary" style="padding:10px;font-size:13.5px;" onclick="submitNewOpinion()">📨 نشر الرأي في خانة المسابقين</button>
-    </div>
-    ${opinions.map(op => `
-      <div class="review-card">
-        <div class="review-head">
-          <div>
-            <span class="review-author">${op.author}</span>
-            <span class="review-role">${op.role}</span>
-          </div>
-          <div style="text-align:left;">
-            <div class="review-stars">${"⭐".repeat(Math.max(1, Math.min(5, op.rating || 5)))}</div>
-            <div style="font-size:10.5px;color:#94a3b8;font-weight:700;">${op.date || ""}</div>
-          </div>
-        </div>
-        <p class="review-body">${op.text}</p>
-      </div>
-    `).join("")}
-  `;
-
-  mount.innerHTML = `
-    <div class="comp-hero">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-        <div>
-          <h3 style="margin:0;font-size:18px;font-weight:900;">🏅 ساحة المسابقين الأبطال والآراء</h3>
-          <p style="margin:3px 0 0;font-size:12px;opacity:.92;font-weight:700;">ترتيبك الحالي: المركز <b>#${myRank}</b> برصيد <b>${myStars} ⭐</b></p>
-        </div>
-        <button class="btn-speak" style="background:rgba(255,255,255,.22);" onclick="openVoiceModal()">🎙️ تجربة الأصوات</button>
-      </div>
-      <div class="comp-podium">
-        <div class="podium-col">
-          <div class="podium-crown">🥈</div>
-          <div class="podium-name">${top3[0].name.replace(" (أنت ⭐)","")}</div>
-          <div class="podium-pts">⭐ ${top3[0].stars}</div>
-        </div>
-        <div class="podium-col p1">
-          <div class="podium-crown">👑</div>
-          <div class="podium-name">${top3[1].name.replace(" (أنت ⭐)","")}</div>
-          <div class="podium-pts">⭐ ${top3[1].stars}</div>
-        </div>
-        <div class="podium-col">
-          <div class="podium-crown">🥉</div>
-          <div class="podium-name">${top3[2].name.replace(" (أنت ⭐)","")}</div>
-          <div class="podium-pts">⭐ ${top3[2].stars}</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="stage-card">
-      <div class="comp-subtabs">
-        <button class="comp-subtab ${contestantsSubTab === 'ranks' ? 'active' : ''}" onclick="setContestantsSubTab('ranks')">🏆 لوحة المتسابقين (${all.length})</button>
-        <button class="comp-subtab ${contestantsSubTab === 'opinions' ? 'active' : ''}" onclick="setContestantsSubTab('opinions')">💬 آراء المسابقين والأهل (${opinions.length})</button>
-      </div>
-      ${contestantsSubTab === 'ranks' ? ranksHtml : opinionsHtml}
-    </div>
-  `;
-}
-
 </script>
 </body>
 </html>
